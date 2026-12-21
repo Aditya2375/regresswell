@@ -4,6 +4,7 @@ import { runEval, compareRuns, drift } from "./js/evalrun.js";
 import { renderReport } from "./js/report.js";
 
 const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"'`]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;", "`": "&#96;" }[c]));
 const pct = (x) => (x * 100).toFixed(1) + "%";
 const signed = (x) => (x >= 0 ? "+" : "") + x.toFixed(1);
 const RUNS_KEY = "regresswell.runs";
@@ -60,14 +61,14 @@ function renderCases() {
   });
   body.innerHTML = rows.map((r) => `<tr class="${r.pass ? "dim" : ""}">
     <td>${r.id}${flipped.has(r.id) ? ' <span class="badge critical">new</span>' : ""}${fixed.has(r.id) ? ' <span class="badge pass">fixed</span>' : ""}</td>
-    <td>${r.expected}</td><td>${r.got}</td><td>${r.ruleFired || "—"}</td>
-    <td class="num">${r.confidence.toFixed(2)}</td><td>${r.summary.replace(/</g, "&lt;")}</td></tr>`).join("")
+    <td>${r.expected}</td><td>${r.got}</td><td>${esc(r.ruleFired || "—")}</td>
+    <td class="num">${r.confidence.toFixed(2)}</td><td>${esc(r.summary)}</td></tr>`).join("")
     || `<tr><td colspan="6">Nothing in this view.</td></tr>`;
 }
 
 function renderSpark() {
   const runs = state.runs.slice(-16);
-  $("spark").innerHTML = runs.map((r) => `<i style="height:${Math.max(4, r.rate * 34)}px" title="${r.config} ${pct(r.rate)}"></i>`).join("");
+  $("spark").innerHTML = runs.map((r) => `<i style="height:${Math.max(4, r.rate * 34)}px" title="${esc(r.config)} ${pct(r.rate)}"></i>`).join("");
   const d = drift(state.runs.map((r) => ({ aggregates: { passRate: r.rate } })));
   $("drift").textContent = state.runs.length < 3 ? "need 3 runs to trend" : d.flagged ? `slow drift ${d.slopePts.toFixed(1)} pts/run` : `trend ${d.slopePts.toFixed(1)} pts/run`;
   $("drift").className = "pill" + (d.flagged ? " err" : "");

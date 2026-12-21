@@ -56,6 +56,17 @@ test("summaryFaithful rejects an invented identifier and accepts a carried one",
   assert.equal(summaryFaithful("refund: refund INV-9999", "please refund INV-2291"), false);
 });
 
+test("the summary masks contact details instead of echoing them", async () => {
+  const cfg = { ...PROMPTS.v1, threshold: -1 };
+  const index = await buildIndex(cfg, fakeEmbed);
+  const text = "Mail sam@brightlane.example about the refund, or call +91 99000 12345.";
+  const [vec] = await fakeEmbed([text]);
+  const out = classify(vec, text, cfg, index);
+  assert.ok(!out.summary.includes("sam@brightlane.example"));
+  assert.ok(!out.summary.includes("99000"));
+  assert.ok(out.summary.includes("[email]"));
+});
+
 test("summaryPolicy enforces the length cap and blocks leaked contact details", () => {
   const cfg = { summary: { maxChars: 40 } };
   assert.equal(summaryPolicy("billing: short and fine", cfg).ok, true);

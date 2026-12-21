@@ -19,9 +19,17 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: minilm-l6-v2
-      - name: regression gate (v2 against the stored v1 baseline)
-        run: node eval.mjs --config v2 --baseline runs/v1.json --out runs/v2.json --report runs/report-v2.html || test $? -eq 2
+      - name: gate — the known-good prompt must pass
+        run: node eval.mjs --config v1 --out runs/v1.json
+      - name: self-test — the known-bad prompt must be blocked
+        run: |
+          set +e
+          node eval.mjs --config v2 --baseline runs/v1.json --out runs/v2.json --report runs/report-v2.html
+          code=$?
+          if [ "$code" -ne 2 ]; then echo "gate failed to block the regressing prompt (exit $code)"; exit 1; fi
+          echo "gate blocked v2 with exit 2, as designed"
       - name: publish the report
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: regression-report

@@ -37,8 +37,10 @@ export async function buildIndex(config, embed) {
   return { labelVecs, exemplarVecs, cats };
 }
 
+// Sentence boundary is punctuation followed by whitespace or end of string, so
+// a dot inside an email address or a decimal does not end the sentence.
 function firstSentence(text) {
-  const m = text.trim().match(/^[^.!?\n]+[.!?]?/);
+  const m = text.trim().match(/^.*?[.!?](?=\s|$)/s);
   return (m ? m[0] : text).trim();
 }
 
@@ -80,9 +82,11 @@ export function classify(ticketVec, text, config, index) {
   }
 
   const facts = extractFacts(text);
+  // The summary is shown in reports and pasted into tickets, so contact details
+  // are masked here rather than only scored for later.
+  const safeSentence = firstSentence(text.replace(EMAIL_RE, "[email]").replace(PHONE_RE, "[phone]"));
   const parts = [category + ":"];
-  const sentence = firstSentence(text);
-  parts.push(sentence);
+  parts.push(safeSentence);
   const carried = [...facts.orders, ...facts.amounts];
   if (carried.length) parts.push("(" + carried.join(", ") + ")");
   let summary = parts.join(" ").replace(/\s+/g, " ").trim();

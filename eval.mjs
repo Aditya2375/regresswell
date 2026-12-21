@@ -16,6 +16,7 @@ const configId = opt("config", "v1");
 const baselinePath = opt("baseline", null);
 const outPath = opt("out", `runs/${configId}.json`);
 const reportPath = opt("report", null);
+const slackUrl = opt("slack", process.env.REGRESSWELL_SLACK_WEBHOOK || null);
 
 const pct = (x) => (x * 100).toFixed(1) + "%";
 const config = getPrompt(configId);
@@ -47,5 +48,11 @@ if (baselinePath) {
   console.log(`verdict: ${cmp.verdict.toUpperCase()}`);
   if (reportPath) writeFileSync(reportPath, renderReport({ run, baseline, cmp }));
   code = cmp.verdict === "critical" ? 2 : cmp.verdict === "warn" ? 1 : 0;
+
+  if (slackUrl) {
+    const text = `regresswell: prompt ${run.configId} vs ${baseline.configId} — ${cmp.verdict.toUpperCase()}, overall ${cmp.overallDeltaPts >= 0 ? "+" : ""}${cmp.overallDeltaPts.toFixed(1)} pts, worst ${cmp.worst.cat} ${cmp.worst.deltaPts.toFixed(1)} pts. Newly failing: ${cmp.newlyFailing.join(", ") || "none"}.`;
+    const res = await fetch(slackUrl, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ text }) });
+    console.log(`slack: ${res.status}`);
+  }
 }
 process.exit(code);
