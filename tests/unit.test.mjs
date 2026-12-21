@@ -182,6 +182,8 @@ test("aggregate counts per-category pass rates and tag breakdowns", () => {
   assert.equal(a.byTag.multi.rate, 0);
   assert.equal(a.byTag.easy.rate, 0.5);
   assert.equal(a.faithfulRate, 2 / 3);
+  assert.equal(a.ruleFirings, 0);
+  assert.equal(a.ruleChanges, 0);
 });
 
 test("prompt diff names what changed between two versions", () => {

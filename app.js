@@ -34,7 +34,7 @@ function renderCards() {
     ["Verdict", cmp ? `<span class="badge ${cmp.verdict}">${cmp.verdict}</span>` : "—"],
     ["Faithful summaries", pct(a.faithfulRate)],
     ["Fact recall", pct(a.factsRecall)],
-    ["Rule overrides", String(a.overrides)]
+    ["Rule firings", String(a.ruleFirings)]
   ];
   $("cards").innerHTML = cards.map(([k, v]) => `<div class="card"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
 }

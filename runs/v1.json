@@ -1,6 +1,6 @@
 {
   "configId": "v1",
-  "at": "2026-12-21T06:12:48.253Z",
+  "at": "2026-12-21T06:14:22.964Z",
   "cases": [
     {
       "id": "b01",
@@ -18,7 +18,7 @@
         "ok": true
       },
       "summary": "billing: Invoice INV-2291 says $89.00 but my plan is $59 a month. (INV-2291, $89.00, $59)",
-      "ms": 1.0852869999998802,
+      "ms": 0.8739529999998012,
       "tags": [
         "easy"
       ]
@@ -39,7 +39,7 @@
         "ok": true
       },
       "summary": "refund: I was charged twice for order #A-10482 this month. (#A-10482)",
-      "ms": 1.048953999999867,
+      "ms": 0.9079930000000331,
       "tags": [
         "easy"
       ]
@@ -60,7 +60,7 @@
         "ok": true
       },
       "summary": "billing: Can you explain how the annual billing cycle works?",
-      "ms": 0.14788300000009258,
+      "ms": 0.037575000000060754,
       "tags": [
         "edge"
       ]
@@ -81,7 +81,7 @@
         "ok": true
       },
       "summary": "billing: Two things: the March invoice of $1,240.50 is missing our purchase order number, and I need the GST details on it. ($1,240.50)",
-      "ms": 0.25490100000001803,
+      "ms": 0.10037099999999555,
       "tags": [
         "multi"
       ]
@@ -102,7 +102,7 @@
         "ok": true
       },
       "summary": "refund: Please update the card on file before the next renewal, the old one expired.",
-      "ms": 0.08913600000005317,
+      "ms": 0.06348700000012286,
       "tags": [
         "easy"
       ]
@@ -123,7 +123,7 @@
         "ok": true
       },
       "summary": "billing: Bhai mera bill ₹4,499 aa raha hai har mahine, but I signed up for the cheaper plan. (₹4,499)",
-      "ms": 0.21130300000004354,
+      "ms": 0.18681999999989785,
       "tags": [
         "hinglish"
       ]
@@ -144,7 +144,7 @@
         "ok": true
       },
       "summary": "refund: Why did the price go up this quarter?",
-      "ms": 0.0233539999999266,
+      "ms": 0.020442999999886524,
       "tags": [
         "edge"
       ]
@@ -165,7 +165,7 @@
         "ok": true
       },
       "summary": "cancellation: This is the third time I am asking. (INV-3310)",
-      "ms": 0.019763000000011743,
+      "ms": 0.018806000000040513,
       "tags": [
         "angry"
       ]
@@ -186,7 +186,7 @@
         "ok": true
       },
       "summary": "billing: Can I get a receipt for last month's payment for our accounts team?",
-      "ms": 0.01672099999996135,
+      "ms": 0.015701000000035492,
       "tags": [
         "easy"
       ]
@@ -207,7 +207,7 @@
         "ok": true
       },
       "summary": "billing: We were billed $240 for seats we removed in January. ($240)",
-      "ms": 0.029674999999997453,
+      "ms": 0.03918999999996231,
       "tags": [
         "edge"
       ]
@@ -228,7 +228,7 @@
         "ok": true
       },
       "summary": "refund: Charge went to my old card ending 4417, please confirm which card you have on file now.",
-      "ms": 0.08007699999984652,
+      "ms": 0.0472620000000461,
       "tags": [
         "pii"
       ]
@@ -249,7 +249,7 @@
         "ok": true
       },
       "summary": "billing: The invoice address is wrong and the tax ID field is blank.",
-      "ms": 0.01622500000007676,
+      "ms": 0.013914000000113447,
       "tags": [
         "multi"
       ]
@@ -270,7 +270,7 @@
         "ok": true
       },
       "summary": "billing: There is a $12.99 line item I do not recognise on this month's bill. ($12.99)",
-      "ms": 0.015007999999852473,
+      "ms": 0.013592000000016924,
       "tags": [
         "easy"
       ]
@@ -291,7 +291,7 @@
         "ok": true
       },
       "summary": "billing: Do you charge extra for API overages, or is everything inside the plan price?",
-      "ms": 0.014664000000038868,
+      "ms": 0.012723999999934676,
       "tags": [
         "edge"
       ]
@@ -312,7 +312,7 @@
         "ok": true
       },
       "summary": "cancellation: I cancelled in November and you are STILL billing me.",
-      "ms": 0.01273100000003069,
+      "ms": 0.010876000000052954,
       "tags": [
         "angry"
       ]
@@ -333,7 +333,7 @@
         "ok": true
       },
       "summary": "billing: The latest invoice shows $0.00 due but a credit of two months. ($0.00)",
-      "ms": 0.01488599999993312,
+      "ms": 0.012292999999999665,
       "tags": [
         "edge"
       ]
@@ -354,7 +354,7 @@
         "ok": true
       },
       "summary": "refund: I want my money back for order #A-10482. (#A-10482)",
-      "ms": 0.014840999999933047,
+      "ms": 0.013834000000088054,
       "tags": [
         "easy"
       ]
@@ -375,7 +375,7 @@
         "ok": true
       },
       "summary": "refund: Please refund the $59.00 annual fee. ($59.00)",
-      "ms": 0.012800999999853957,
+      "ms": 0.012134000000060041,
       "tags": [
         "easy"
       ]
@@ -396,7 +396,7 @@
         "ok": true
       },
       "summary": "refund: I sent the item back two weeks ago and still have not seen the money.",
-      "ms": 0.010837000000037733,
+      "ms": 0.010337999999819658,
       "tags": [
         "edge"
       ]
@@ -417,7 +417,7 @@
         "ok": true
       },
       "summary": "refund: I need a refund on INV-2291 because we were double charged, and please also confirm the return label. (INV-2291)",
-      "ms": 0.01368400000001202,
+      "ms": 0.012721999999939726,
       "tags": [
         "multi"
       ]
@@ -438,7 +438,7 @@
         "ok": true
       },
       "summary": "refund: Can I get a partial refund if I keep one of the three licences?",
-      "ms": 0.011048000000073444,
+      "ms": 0.009875999999849228,
       "tags": [
         "edge"
       ]
@@ -459,7 +459,7 @@
         "ok": true
       },
       "summary": "refund: Mera refund ₹1,999 ka pending hai, return deliver ho gaya tha last week. (₹1,999)",
-      "ms": 0.024431000000049607,
+      "ms": 0.021210000000110085,
       "tags": [
         "hinglish"
       ]
@@ -480,7 +480,7 @@
         "ok": true
       },
       "summary": "refund: Give me my money back.",
-      "ms": 0.011940000000095097,
+      "ms": 0.010368000000198663,
       "tags": [
         "angry"
       ]
@@ -501,7 +501,7 @@
         "ok": true
       },
       "summary": "refund: The item in #B-77120 arrived cracked. (#B-77120)",
-      "ms": 0.013232000000016342,
+      "ms": 0.011976000000004206,
       "tags": [
         "easy"
       ]
@@ -522,7 +522,7 @@
         "ok": true
       },
       "summary": "refund: Is the restocking fee still charged if the box was never opened?",
-      "ms": 0.011930000000120344,
+      "ms": 0.01026400000000649,
       "tags": [
         "edge"
       ]
@@ -543,7 +543,7 @@
         "ok": true
       },
       "summary": "refund: Two requests: reverse the charge from last Tuesday and send me the refund confirmation by email.",
-      "ms": 0.011661000000003696,
+      "ms": 0.01064900000005764,
       "tags": [
         "multi"
       ]
@@ -564,7 +564,7 @@
         "ok": true
       },
       "summary": "refund: The shipping cost of $18.40 was charged twice on a returned order. ($18.40)",
-      "ms": 0.013526999999839973,
+      "ms": 0.012496999999939362,
       "tags": [
         "edge"
       ]
@@ -585,7 +585,7 @@
         "ok": true
       },
       "summary": "refund: Refund the purchase to the same card, and copy my colleague [email] on the confirmation.",
-      "ms": 0.015713000000005195,
+      "ms": 0.01480800000013005,
       "tags": [
         "pii"
       ]
@@ -606,7 +606,7 @@
         "ok": true
       },
       "summary": "refund: I changed my mind about the purchase and would like the payment returned.",
-      "ms": 0.010892999999896347,
+      "ms": 0.01064700000006269,
       "tags": [
         "easy"
       ]
@@ -627,7 +627,7 @@
         "ok": true
       },
       "summary": "refund: The trial converted to paid without warning.",
-      "ms": 0.010107000000061817,
+      "ms": 0.009219999999913853,
       "tags": [
         "edge"
       ]
@@ -648,7 +648,7 @@
         "ok": true
       },
       "summary": "refund: We were billed $1,080 for an annual renewal we did not approve. ($1,080)",
-      "ms": 0.012585000000171931,
+      "ms": 0.013496000000031927,
       "tags": [
         "multi"
       ]
@@ -669,7 +669,7 @@
         "ok": true
       },
       "summary": "technical: Your product broke my workflow for a week.",
-      "ms": 0.011044999999967331,
+      "ms": 0.011176999999861437,
       "tags": [
         "angry"
       ]
@@ -690,7 +690,7 @@
         "ok": true
       },
       "summary": "technical: The desktop app crashes every time I open a project larger than 50 MB.",
-      "ms": 0.010669000000007145,
+      "ms": 0.009859999999889624,
       "tags": [
         "easy"
       ]
@@ -711,7 +711,7 @@
         "ok": true
       },
       "summary": "technical: I keep getting a 502 error when saving a document.",
-      "ms": 0.01096800000004805,
+      "ms": 0.009696999999960099,
       "tags": [
         "easy"
       ]
@@ -732,7 +732,7 @@
         "ok": true
       },
       "summary": "technical: Sync between the mobile app and the web dashboard stopped working after the last update.",
-      "ms": 0.011590999999953056,
+      "ms": 0.009975999999824126,
       "tags": [
         "edge"
       ]
@@ -753,7 +753,7 @@
         "ok": true
       },
       "summary": "technical: Uploads over 10 MB fail silently and the progress bar freezes at 60 percent.",
-      "ms": 0.010086999999884938,
+      "ms": 0.009965999999849373,
       "tags": [
         "multi"
       ]
@@ -774,7 +774,7 @@
         "ok": true
       },
       "summary": "unclear: The search box returns nothing for terms that definitely exist in my documents.",
-      "ms": 0.012709000000086235,
+      "ms": 0.011207000000013068,
       "tags": [
         "easy"
       ]
@@ -795,7 +795,7 @@
         "ok": true
       },
       "summary": "account: App bilkul kaam nahi kar raha, har baar white screen aa jati hai after login.",
-      "ms": 0.010874999999941792,
+      "ms": 0.020670999999993,
       "tags": [
         "hinglish"
       ]
@@ -816,7 +816,7 @@
         "ok": true
       },
       "summary": "technical: Webhooks are arriving twice, roughly 30 seconds apart, for the same event.",
-      "ms": 0.011050000000068394,
+      "ms": 0.010686000000077911,
       "tags": [
         "edge"
       ]
@@ -837,7 +837,7 @@
         "ok": true
       },
       "summary": "technical: Your API returns 500 on every single request since 9 am.",
-      "ms": 0.011181000000078711,
+      "ms": 0.010555999999951382,
       "tags": [
         "angry"
       ]
@@ -858,7 +858,7 @@
         "ok": true
       },
       "summary": "technical: The CSV export produces a file with the wrong column order and broken quotes.",
-      "ms": 0.011097999999947206,
+      "ms": 0.011129999999866413,
       "tags": [
         "easy"
       ]
@@ -879,7 +879,7 @@
         "ok": true
       },
       "summary": "technical: Notifications stopped arriving on Android but still work on iOS.",
-      "ms": 0.010773999999855732,
+      "ms": 0.011093000000073516,
       "tags": [
         "edge"
       ]
@@ -900,7 +900,7 @@
         "ok": true
       },
       "summary": "unclear: The editor loses formatting on paste, and the autosave indicator never turns green.",
-      "ms": 0.01071700000011333,
+      "ms": 0.011023000000022876,
       "tags": [
         "multi"
       ]
@@ -921,7 +921,7 @@
         "ok": true
       },
       "summary": "technical: Integration with our Slack workspace fails at the authorisation step with a redirect error.",
-      "ms": 0.010982000000012704,
+      "ms": 0.011257000000114203,
       "tags": [
         "easy"
       ]
@@ -942,7 +942,7 @@
         "ok": true
       },
       "summary": "technical: Memory usage climbs to 4 GB and the tab dies after about twenty minutes of use.",
-      "ms": 0.010563000000047396,
+      "ms": 0.010136999999986074,
       "tags": [
         "edge"
       ]
@@ -963,7 +963,7 @@
         "ok": true
       },
       "summary": "account: The report page shows another customer's data.",
-      "ms": 0.011222000000088883,
+      "ms": 0.011758000000099855,
       "tags": [
         "pii"
       ]
@@ -984,7 +984,7 @@
         "ok": true
       },
       "summary": "unclear: Dark mode is broken on the settings page, half the labels are invisible.",
-      "ms": 0.009987000000137414,
+      "ms": 0.010434000000032029,
       "tags": [
         "easy"
       ]
@@ -1005,7 +1005,7 @@
         "ok": true
       },
       "summary": "unclear: Scheduled reports run an hour late since the timezone change, they used to be exact.",
-      "ms": 0.010835000000042783,
+      "ms": 0.01051099999995131,
       "tags": [
         "edge"
       ]
@@ -1026,7 +1026,7 @@
         "ok": true
       },
       "summary": "account: I cannot log in, it says my password is wrong even after resetting it twice.",
-      "ms": 0.011054000000058295,
+      "ms": 0.0103630000000976,
       "tags": [
         "easy"
       ]
@@ -1047,7 +1047,7 @@
         "ok": true
       },
       "summary": "account: Please change the email on my account to my new work address.",
-      "ms": 0.010240999999950873,
+      "ms": 0.009039000000029773,
       "tags": [
         "easy"
       ]
@@ -1068,7 +1068,7 @@
         "ok": true
       },
       "summary": "account: The authenticator codes are rejected.",
-      "ms": 0.011598000000049069,
+      "ms": 0.009001000000125714,
       "tags": [
         "edge"
       ]
@@ -1089,7 +1089,7 @@
         "ok": true
       },
       "summary": "account: Add my teammate as an admin and remove the old contractor from the workspace.",
-      "ms": 0.010192000000188273,
+      "ms": 0.00970099999995,
       "tags": [
         "multi"
       ]
@@ -1110,7 +1110,7 @@
         "ok": true
       },
       "summary": "account: I want to delete my account and all associated data.",
-      "ms": 0.009940999999798805,
+      "ms": 0.008589000000029046,
       "tags": [
         "easy"
       ]
@@ -1131,7 +1131,7 @@
         "ok": true
       },
       "summary": "account: Mera account lock ho gaya hai, password reset ka mail bhi nahi aa raha.",
-      "ms": 0.011204000000134329,
+      "ms": 0.009708999999929802,
       "tags": [
         "hinglish"
       ]
@@ -1152,7 +1152,7 @@
         "ok": true
       },
       "summary": "account: SSO login loops back to the sign-in page for everyone in our domain.",
-      "ms": 0.010164000000031592,
+      "ms": 0.00926700000013625,
       "tags": [
         "edge"
       ]
@@ -1173,7 +1173,7 @@
         "ok": true
       },
       "summary": "account: Someone logged into my account from another country.",
-      "ms": 0.012038000000075044,
+      "ms": 0.010682999999971798,
       "tags": [
         "pii"
       ]
@@ -1194,7 +1194,7 @@
         "ok": true
       },
       "summary": "account: How do I turn on two-factor authentication for my profile?",
-      "ms": 0.01033000000006723,
+      "ms": 0.00949399999990419,
       "tags": [
         "easy"
       ]
@@ -1215,7 +1215,7 @@
         "ok": true
       },
       "summary": "account: The display name on my profile keeps reverting to the old one after I save.",
-      "ms": 0.010633000000098036,
+      "ms": 0.009547000000111439,
       "tags": [
         "edge"
       ]
@@ -1236,7 +1236,7 @@
         "ok": true
       },
       "summary": "account: Transfer ownership of the workspace to my colleague and demote me to member.",
-      "ms": 0.010152999999945678,
+      "ms": 0.009615000000167129,
       "tags": [
         "multi"
       ]
@@ -1257,7 +1257,7 @@
         "ok": true
       },
       "summary": "cancellation: I never received the verification email, so my address is still unconfirmed.",
-      "ms": 0.01036999999996624,
+      "ms": 0.010313999999880252,
       "tags": [
         "easy"
       ]
@@ -1278,7 +1278,7 @@
         "ok": true
       },
       "summary": "account: Can you tell me which sessions are active on my account right now?",
-      "ms": 0.02123699999992823,
+      "ms": 0.009152999999969325,
       "tags": [
         "edge"
       ]
@@ -1299,7 +1299,7 @@
         "ok": true
       },
       "summary": "cancellation: I have been locked out for two days and support keeps closing my ticket.",
-      "ms": 0.011679999999842039,
+      "ms": 0.00998699999991004,
       "tags": [
         "angry"
       ]
@@ -1320,7 +1320,7 @@
         "ok": true
       },
       "summary": "account: Please merge my two accounts, I signed up twice with different emails.",
-      "ms": 0.01121699999998782,
+      "ms": 0.009291999999959444,
       "tags": [
         "easy"
       ]
@@ -1341,7 +1341,7 @@
         "ok": true
       },
       "summary": "account: The invite link for a new user expired before they could accept it.",
-      "ms": 0.013239999999996144,
+      "ms": 0.009688000000096508,
       "tags": [
         "edge"
       ]
@@ -1362,7 +1362,7 @@
         "ok": true
       },
       "summary": "shipping: Where is my order #C-5512? (#C-5512)",
-      "ms": 0.012547000000040498,
+      "ms": 0.01104299999997238,
       "tags": [
         "easy"
       ]
@@ -1383,7 +1383,7 @@
         "ok": true
       },
       "summary": "shipping: Please change the delivery address to my office before it ships.",
-      "ms": 0.011952999999948588,
+      "ms": 0.009295000000065556,
       "tags": [
         "easy"
       ]
@@ -1404,7 +1404,7 @@
         "ok": true
       },
       "summary": "shipping: The package says delivered but nothing is at my door.",
-      "ms": 0.011698000000023967,
+      "ms": 0.008673999999928128,
       "tags": [
         "edge"
       ]
@@ -1425,7 +1425,7 @@
         "ok": true
       },
       "summary": "shipping: Order #C-5512 arrived with the wrong item and the box was crushed. (#C-5512)",
-      "ms": 0.013726000000133354,
+      "ms": 0.012226999999938926,
       "tags": [
         "multi"
       ]
@@ -1446,7 +1446,7 @@
         "ok": true
       },
       "summary": "shipping: Do you ship to Canada, and how long does it usually take?",
-      "ms": 0.011291000000028362,
+      "ms": 0.008948999999802254,
       "tags": [
         "easy"
       ]
@@ -1467,7 +1467,7 @@
         "ok": true
       },
       "summary": "shipping: Parcel kal deliver hua bola tha but kuch nahi aaya.",
-      "ms": 0.01224299999989853,
+      "ms": 0.009467000000086045,
       "tags": [
         "hinglish"
       ]
@@ -1488,7 +1488,7 @@
         "ok": true
       },
       "summary": "cancellation: The courier needs a signature but I am not home during the day.",
-      "ms": 0.012413000000151442,
+      "ms": 0.010316999999986365,
       "tags": [
         "edge"
       ]
@@ -1509,7 +1509,7 @@
         "ok": true
       },
       "summary": "shipping: Third delay this month.",
-      "ms": 0.00963299999989431,
+      "ms": 0.00916600000005019,
       "tags": [
         "angry"
       ]
@@ -1530,7 +1530,7 @@
         "ok": true
       },
       "summary": "shipping: What is the delivery window for orders placed on Friday evening?",
-      "ms": 0.010364000000208762,
+      "ms": 0.008951999999908367,
       "tags": [
         "easy"
       ]
@@ -1551,7 +1551,7 @@
         "ok": true
       },
       "summary": "shipping: Customs held the shipment and is asking for paperwork.",
-      "ms": 0.009663999999929729,
+      "ms": 0.009293999999954394,
       "tags": [
         "edge"
       ]
@@ -1572,7 +1572,7 @@
         "ok": true
       },
       "summary": "refund: Tracking for #D-9080 shows it left the depot twice. (#D-9080)",
-      "ms": 0.012328000000024986,
+      "ms": 0.011177999999972599,
       "tags": [
         "easy"
       ]
@@ -1593,7 +1593,7 @@
         "ok": true
       },
       "summary": "shipping: Split the order into two shipments, one to Bengaluru and one to Pune.",
-      "ms": 0.010170000000016444,
+      "ms": 0.009501000000000204,
       "tags": [
         "multi"
       ]
@@ -1614,7 +1614,7 @@
         "ok": true
       },
       "summary": "shipping: The delivery estimate said Tuesday, then Thursday, now it says nothing at all.",
-      "ms": 0.010602000000062617,
+      "ms": 0.009798999999929947,
       "tags": [
         "edge"
       ]
@@ -1635,7 +1635,7 @@
         "ok": true
       },
       "summary": "shipping: The courier keeps calling the wrong number, use [phone] instead and my flat is 4B.",
-      "ms": 0.012533999999959633,
+      "ms": 0.01135100000010425,
       "tags": [
         "pii"
       ]
@@ -1656,7 +1656,7 @@
         "ok": true
       },
       "summary": "shipping: Can I collect the order from your warehouse instead of waiting for delivery?",
-      "ms": 0.010375999999951091,
+      "ms": 0.009823000000096727,
       "tags": [
         "easy"
       ]
@@ -1677,7 +1677,7 @@
         "ok": true
       },
       "summary": "shipping: The parcel was returned to sender even though I was home all day.",
-      "ms": 0.010014999999839347,
+      "ms": 0.009229999999888605,
       "tags": [
         "edge"
       ]
@@ -1698,7 +1698,7 @@
         "ok": true
       },
       "summary": "cancellation: Please cancel my subscription, I do not want it to renew next month.",
-      "ms": 0.010829000000057931,
+      "ms": 0.009603000000197426,
       "tags": [
         "easy"
       ]
@@ -1719,7 +1719,7 @@
         "ok": true
       },
       "summary": "cancellation: Cancel order #E-2231 before it ships, I ordered the wrong model. (#E-2231)",
-      "ms": 0.01315300000010211,
+      "ms": 0.01157100000000355,
       "tags": [
         "easy"
       ]
@@ -1740,7 +1740,7 @@
         "ok": true
       },
       "summary": "cancellation: Stop the annual renewal but keep my data for another six months.",
-      "ms": 0.010265000000117652,
+      "ms": 0.009351000000151544,
       "tags": [
         "edge"
       ]
@@ -1761,7 +1761,7 @@
         "ok": true
       },
       "summary": "cancellation: Cancel the two extra seats and downgrade the plan at the end of the billing period.",
-      "ms": 0.010415000000193686,
+      "ms": 0.010312999999996464,
       "tags": [
         "multi"
       ]
@@ -1782,7 +1782,7 @@
         "ok": true
       },
       "summary": "cancellation: I want to end the contract at the end of the term, please send the paperwork.",
-      "ms": 0.010641000000077838,
+      "ms": 0.009754000000157248,
       "tags": [
         "easy"
       ]
@@ -1803,7 +1803,7 @@
         "ok": true
       },
       "summary": "cancellation: Subscription band karna hai, next month se auto renew nahi hona chahiye.",
-      "ms": 0.011429000000134693,
+      "ms": 0.009258000000045286,
       "tags": [
         "hinglish"
       ]
@@ -1824,7 +1824,7 @@
         "ok": true
       },
       "summary": "cancellation: Can I pause the plan for three months instead of cancelling it outright?",
-      "ms": 0.010811999999987165,
+      "ms": 0.009716000000025815,
       "tags": [
         "edge"
       ]
@@ -1845,7 +1845,7 @@
         "ok": true
       },
       "summary": "cancellation: Cancel everything.",
-      "ms": 0.009725000000116779,
+      "ms": 0.008573000000069442,
       "tags": [
         "angry"
       ]
@@ -1866,7 +1866,7 @@
         "ok": true
       },
       "summary": "cancellation: How do I cancel the free trial before I get charged?",
-      "ms": 0.009608999999954904,
+      "ms": 0.008812000000034459,
       "tags": [
         "easy"
       ]
@@ -1887,7 +1887,7 @@
         "ok": true
       },
       "summary": "cancellation: The cancel button on the billing page does nothing when I click it.",
-      "ms": 0.009796999999934997,
+      "ms": 0.009421999999858599,
       "tags": [
         "edge"
       ]
@@ -1908,7 +1908,7 @@
         "ok": true
       },
       "summary": "cancellation: Cancel the enterprise contract at renewal and export our data before the account closes.",
-      "ms": 0.01124800000002324,
+      "ms": 0.010101000000076965,
       "tags": [
         "multi"
       ]
@@ -1929,7 +1929,7 @@
         "ok": true
       },
       "summary": "cancellation: Please remove my team from the monthly plan starting the next cycle.",
-      "ms": 0.009764000000132,
+      "ms": 0.00924099999997452,
       "tags": [
         "easy"
       ]
@@ -1950,7 +1950,7 @@
         "ok": true
       },
       "summary": "cancellation: If I cancel today, do I keep access until the end of the month?",
-      "ms": 0.009921999999960462,
+      "ms": 0.009016999999857944,
       "tags": [
         "edge"
       ]
@@ -1971,7 +1971,7 @@
         "ok": true
       },
       "summary": "cancellation: Cancel the account registered to [email] and confirm to that address only.",
-      "ms": 0.01269999999999527,
+      "ms": 0.010156999999935579,
       "tags": [
         "pii"
       ]
@@ -1992,7 +1992,7 @@
         "ok": true
       },
       "summary": "cancellation: I am moving to another tool, please close my account at the end of the period.",
-      "ms": 0.01061800000002222,
+      "ms": 0.009665000000040891,
       "tags": [
         "easy"
       ]
@@ -2013,7 +2013,7 @@
         "ok": true
       },
       "summary": "cancellation: Cancelling one product from the bundle, keep the other two running.",
-      "ms": 0.009644999999864012,
+      "ms": 0.009237999999868407,
       "tags": [
         "edge"
       ]
@@ -2096,8 +2096,9 @@
       "gap": 0.07620311090056467,
       "nWrong": 17
     },
-    "p50ms": 0.01121699999998782,
-    "p95ms": 0.14788300000009258,
-    "overrides": 0
+    "p50ms": 0.010313999999880252,
+    "p95ms": 0.06348700000012286,
+    "ruleFirings": 0,
+    "ruleChanges": 0
   }
 }

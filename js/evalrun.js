@@ -33,7 +33,8 @@ export function aggregate(results) {
     calibration: calibration(results),
     p50ms: percentile(results.map((r) => r.ms), 50),
     p95ms: percentile(results.map((r) => r.ms), 95),
-    overrides: results.filter((r) => r.ruleChanged).length
+    ruleFirings: results.filter((r) => r.ruleFired).length,
+    ruleChanges: results.filter((r) => r.ruleChanged).length
   };
 }
 

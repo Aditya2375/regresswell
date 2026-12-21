@@ -48,7 +48,7 @@ Overall **82.3%**, faithful summaries 93.8%, fact recall 100.0%.
 - overall 79.2% (-3.1 pts)
 - verdict **CRITICAL**, exit code 2
 
-The cause is visible in the drill-down: "I want my money back", "give me my money back" and "return the payment" contain no word *refund*, so the guardrail fires and files them as billing. The tool names the eight cases that flipped, so the fix is a decision about the prompt rather than a hunt through logs.
+The cause is not what the change looks like it is doing. The guardrail fires on 18 tickets and changes the answer on **none** of them: by then the new billing exemplars ("I was billed twice", "the invoice amount is wrong") already pull every money-shaped ticket into billing, including refunds phrased as "my money back" or "the payment returned". The rule that was written to fix billing is decoration; the exemplars next to it caused the damage. That is exactly the class of change an eyeball review approves and a per-category gate refuses.
 
 ### v3 against v1: a fix that still has a cost
 
