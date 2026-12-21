@@ -1,0 +1,28 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: cache the embedding model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: minilm-l6-v2
+      - name: regression gate (v2 against the stored v1 baseline)
+        run: node eval.mjs --config v2 --baseline runs/v1.json --out runs/v2.json --report runs/report-v2.html || test $? -eq 2
+      - name: publish the report
+        uses: actions/upload-artifact@v4
+        with:
+          name: regression-report
+          path: runs/report-v2.html

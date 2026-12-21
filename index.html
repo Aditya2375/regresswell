@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>regresswell — model regression detection</title>
+<meta name="description" content="Compare two versions of an AI feature against a human-labelled golden set, see exactly what got worse per category, and block the merge on a critical regression.">
+<style>
+:root{--bg:#0e1116;--panel:#161b22;--line:#26303b;--ink:#e6edf3;--dim:#8b98a5;--good:#3fb950;--warn:#d29922;--bad:#f85149;--accent:#58a6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:28px 24px 18px;border-bottom:1px solid var(--line)}h1{margin:0;font-size:22px;letter-spacing:-.01em}
+.sub{color:var(--dim);margin:.35rem 0 0;max-width:70ch}
+main{padding:20px 24px 60px;max-width:1180px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+label{font-size:13px;color:var(--dim)}select,button{font:inherit;background:#0d1117;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+button.primary{background:var(--accent);color:#06121f;border-color:var(--accent);font-weight:600;cursor:pointer}
+button.primary:disabled{opacity:.5;cursor:default}
+button.ghost{cursor:pointer}
+.pill{font-size:12px;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--dim)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+.card .k{font-size:12px;color:var(--dim);text-transform:uppercase;letter-spacing:.04em}
+.card .v{font-size:26px;font-weight:650;margin-top:4px}
+.badge{display:inline-block;padding:2px 8px;border-radius:6px;font-size:12px;font-weight:600}
+.pass{background:rgba(63,185,80,.15);color:var(--good)}.warn{background:rgba(210,153,34,.15);color:var(--warn)}.critical{background:rgba(248,81,73,.15);color:var(--bad)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+tr.dim td{color:var(--dim)}td.num{font-variant-numeric:tabular-nums}
+.delta.neg{color:var(--bad)}.delta.pos{color:var(--good)}
+.tabs{display:flex;gap:8px;margin-bottom:10px}.tabs button{border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:#1f6feb22;border-color:var(--accent);color:var(--accent)}
+code{background:#0d1117;padding:1px 5px;border-radius:5px;font-size:13px}
+.foot{color:var(--dim);font-size:13px;margin-top:22px}
+.spark{display:flex;gap:3px;align-items:flex-end;height:34px}
+.spark i{display:block;width:9px;background:var(--accent);opacity:.7;border-radius:2px 2px 0 0}
+.err{color:var(--bad)}
+</style>
+</head>
+<body>
+<header>
+  <h1>regresswell</h1>
+  <p class="sub">A regression test for the behaviour of an AI feature. Two prompt versions, one human-labelled golden set of 96 support tickets, per-category pass rates and a gate that refuses a change that makes any category meaningfully worse.</p>
+</header>
+<main>
+  <div class="panel">
+    <div class="row">
+      <label for="config">Prompt under test</label>
+      <select id="config"><option value="v2">v2 · money rule + technical exemplars</option><option value="v1">v1 · baseline</option><option value="v3">v3 · rule removed, refund exemplars added</option></select>
+      <label for="baseline">Baseline</label>
+      <select id="baseline"><option value="v1">v1</option><option value="v2">v2</option><option value="v3">v3</option></select>
+      <button class="primary" id="run">Run evaluation</button>
+      <span class="pill" id="status">model idle</span>
+    </div>
+    <p class="sub" id="note" style="margin-top:10px"></p>
+  </div>
+
+  <div class="cards" id="cards"></div>
+
+  <div class="panel">
+    <table id="cats"><thead><tr><th>Category</th><th>Baseline</th><th>Current</th><th>Delta</th><th>Severity</th></tr></thead><tbody></tbody></table>
+  </div>
+
+  <div class="panel">
+    <div class="tabs" id="tabs">
+      <button data-filter="all" aria-pressed="true">All 96</button>
+      <button data-filter="failing" aria-pressed="false">Failing</button>
+      <button data-filter="flipped" aria-pressed="false">Newly failing</button>
+      <button data-filter="fixed" aria-pressed="false">Newly passing</button>
+    </div>
+    <table id="cases"><thead><tr><th>Case</th><th>Expected</th><th>Predicted</th><th>Rule</th><th>Conf</th><th>Summary</th></tr></thead><tbody></tbody></table>
+  </div>
+
+  <div class="panel">
+    <div class="row" style="justify-content:space-between">
+      <div><strong>Recent runs</strong> <span class="pill" id="drift">—</span></div>
+      <div class="row">
+        <div class="spark" id="spark"></div>
+        <button class="ghost" id="report">Download HTML report</button>
+        <button class="ghost" id="slack">Copy Slack alert</button>
+      </div>
+    </div>
+    <p class="sub">Runs are kept in this browser only. The same comparison runs headless in CI: <code>node eval.mjs --config v2 --baseline runs/v1.json</code>, exit code 2 on a critical regression.</p>
+  </div>
+
+  <p class="foot">Golden set and prompt versions are in the repository. Everything runs locally: the embedding model is downloaded once and executed in WebAssembly in this tab. No ticket text leaves the page.</p>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

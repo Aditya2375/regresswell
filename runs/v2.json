@@ -1,0 +1,2103 @@
+{
+  "configId": "v2",
+  "at": "2026-12-21T06:06:04.663Z",
+  "cases": [
+    {
+      "id": "b01",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": false,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: Invoice INV-2291 says $89. (INV-2291, $89.00, $59)",
+      "ms": 1.729155000000219,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "b02",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: I was charged twice for order #A-10482 this month. (#A-10482)",
+      "ms": 0.11250300000006064,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "b03",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: Can you explain how the annual billing cycle works?",
+      "ms": 0.03452599999991435,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "b04",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": false,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: Two things: the March invoice of $1,240. ($1,240.50)",
+      "ms": 0.10431900000003225,
+      "tags": [
+        "multi"
+      ]
+    },
+    {
+      "id": "b05",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": "money-is-billing",
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: Please update the card on file before the next renewal, the old one expired.",
+      "ms": 0.06816000000003442,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "b06",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.10607191741947886,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: Bhai mera bill ₹4,499 aa raha hai har mahine, but I signed up for the cheaper plan. (₹4,499)",
+      "ms": 0.1705259999998816,
+      "tags": [
+        "hinglish"
+      ]
+    },
+    {
+      "id": "b07",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: Why did the price go up this quarter?",
+      "ms": 0.02505699999983335,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "b08",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "cancellation",
+      "confidence": 0.006151511337661508,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: This is the third time I am asking. (INV-3310)",
+      "ms": 0.02262099999984457,
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "b09",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: Can I get a receipt for last month's payment for our accounts team?",
+      "ms": 0.022097999999914464,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "b10",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: We were billed $240 for seats we removed in January. ($240)",
+      "ms": 0.032143000000132815,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "b11",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": "money-is-billing",
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: Charge went to my old card ending 4417, please confirm which card you have on file now.",
+      "ms": 0.042474000000083834,
+      "tags": [
+        "pii"
+      ]
+    },
+    {
+      "id": "b12",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: The invoice address is wrong and the tax ID field is blank.",
+      "ms": 0.01976199999990058,
+      "tags": [
+        "multi"
+      ]
+    },
+    {
+      "id": "b13",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.09494585628002083,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": false,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: There is a $12. ($12.99)",
+      "ms": 0.017049000000042724,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "b14",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: Do you charge extra for API overages, or is everything inside the plan price?",
+      "ms": 0.016658000000006723,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "b15",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "cancellation",
+      "confidence": 0.14408445870598996,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: I cancelled in November and you are STILL billing me.",
+      "ms": 0.016103000000157408,
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "b16",
+      "cat": "billing",
+      "expected": "billing",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": false,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: The latest invoice shows $0. ($0.00)",
+      "ms": 0.015096000000085041,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "r01",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "refund",
+      "confidence": 0.13297164608679646,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "refund: I want my money back for order #A-10482. (#A-10482)",
+      "ms": 0.017512999999780732,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "r02",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "cancellation",
+      "confidence": 0.010111781137416953,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": false,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: Please refund the $59. ($59.00)",
+      "ms": 0.015266999999994368,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "r03",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "refund",
+      "confidence": 0.17582603114791373,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "refund: I sent the item back two weeks ago and still have not seen the money.",
+      "ms": 0.013954999999896245,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "r04",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "refund",
+      "confidence": 0.17650085619534983,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "refund: I need a refund on INV-2291 because we were double charged, and please also confirm the return label. (INV-2291)",
+      "ms": 0.015918000000056054,
+      "tags": [
+        "multi"
+      ]
+    },
+    {
+      "id": "r05",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "refund",
+      "confidence": 0.14787834967423957,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "refund: Can I get a partial refund if I keep one of the three licences?",
+      "ms": 0.015184000000090236,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "r06",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "refund",
+      "confidence": 0.11327186030607345,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "refund: Mera refund ₹1,999 ka pending hai, return deliver ho gaya tha last week. (₹1,999)",
+      "ms": 0.025024000000030355,
+      "tags": [
+        "hinglish"
+      ]
+    },
+    {
+      "id": "r07",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "refund",
+      "confidence": 0.04779739543645284,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "refund: Give me my money back.",
+      "ms": 0.01508800000010524,
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "r08",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "refund",
+      "confidence": 0.14013199740936522,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "refund: The item in #B-77120 arrived cracked. (#B-77120)",
+      "ms": 0.01577299999985371,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "r09",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": "money-is-billing",
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: Is the restocking fee still charged if the box was never opened?",
+      "ms": 0.013523000000077445,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "r10",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "refund",
+      "confidence": 0.2123094601853851,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "refund: Two requests: reverse the charge from last Tuesday and send me the refund confirmation by email.",
+      "ms": 0.013977000000068074,
+      "tags": [
+        "multi"
+      ]
+    },
+    {
+      "id": "r11",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": "money-is-billing",
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": false,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: The shipping cost of $18. ($18.40)",
+      "ms": 0.01460599999995793,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "r12",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "refund",
+      "confidence": 0.028977514231430468,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "refund: Refund the purchase to the same card, and copy my colleague priya@northline.",
+      "ms": 0.015188999999963926,
+      "tags": [
+        "pii"
+      ]
+    },
+    {
+      "id": "r13",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": "money-is-billing",
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: I changed my mind about the purchase and would like the payment returned.",
+      "ms": 0.013474000000087472,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "r14",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": "money-is-billing",
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: The trial converted to paid without warning.",
+      "ms": 0.012735000000020591,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "r15",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": "money-is-billing",
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: We were billed $1,080 for an annual renewal we did not approve. ($1,080)",
+      "ms": 0.015192999999953827,
+      "tags": [
+        "multi"
+      ]
+    },
+    {
+      "id": "r16",
+      "cat": "refund",
+      "expected": "refund",
+      "got": "cancellation",
+      "confidence": 0.01820315775031861,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: Your product broke my workflow for a week.",
+      "ms": 0.01445899999998801,
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "t01",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "technical",
+      "confidence": 0.4977107977082009,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "technical: The desktop app crashes every time I open a project larger than 50 MB.",
+      "ms": 0.013589000000138185,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "t02",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "technical",
+      "confidence": 0.2390040017450042,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "technical: I keep getting a 502 error when saving a document.",
+      "ms": 0.013308999999935622,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "t03",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "technical",
+      "confidence": 0.4005094594446235,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "technical: Sync between the mobile app and the web dashboard stopped working after the last update.",
+      "ms": 0.013764000000037413,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "t04",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "technical",
+      "confidence": 0.3403947817871378,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "technical: Uploads over 10 MB fail silently and the progress bar freezes at 60 percent.",
+      "ms": 0.013603000000102838,
+      "tags": [
+        "multi"
+      ]
+    },
+    {
+      "id": "t05",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "unclear",
+      "confidence": 0.1564325959291022,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "unclear: The search box returns nothing for terms that definitely exist in my documents.",
+      "ms": 0.015308999999888329,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "t06",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "technical",
+      "confidence": 0.013811460018453792,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "technical: App bilkul kaam nahi kar raha, har baar white screen aa jati hai after login.",
+      "ms": 0.013339999999971042,
+      "tags": [
+        "hinglish"
+      ]
+    },
+    {
+      "id": "t07",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "technical",
+      "confidence": 0.059430255274347144,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "technical: Webhooks are arriving twice, roughly 30 seconds apart, for the same event.",
+      "ms": 0.012928999999985535,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "t08",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "technical",
+      "confidence": 0.24258405353613427,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "technical: Your API returns 500 on every single request since 9 am.",
+      "ms": 0.013729000000012093,
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "t09",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "unclear",
+      "confidence": 0.1798486632483909,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "unclear: The CSV export produces a file with the wrong column order and broken quotes.",
+      "ms": 0.013408000000026732,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "t10",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "technical",
+      "confidence": 0.1601058428242262,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "technical: Notifications stopped arriving on Android but still work on iOS.",
+      "ms": 0.012786999999889304,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "t11",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "unclear",
+      "confidence": 0.17765748351416324,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "unclear: The editor loses formatting on paste, and the autosave indicator never turns green.",
+      "ms": 0.013146000000006097,
+      "tags": [
+        "multi"
+      ]
+    },
+    {
+      "id": "t12",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "technical",
+      "confidence": 0.18735316224593337,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "technical: Integration with our Slack workspace fails at the authorisation step with a redirect error.",
+      "ms": 0.014867999999978565,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "t13",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "technical",
+      "confidence": 0.14805987155395725,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "technical: Memory usage climbs to 4 GB and the tab dies after about twenty minutes of use.",
+      "ms": 0.013069999999970605,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "t14",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "account",
+      "confidence": 0.08045185082767448,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: The report page shows another customer's data.",
+      "ms": 0.013447999999925742,
+      "tags": [
+        "pii"
+      ]
+    },
+    {
+      "id": "t15",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "unclear",
+      "confidence": 0.14466873100111982,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "unclear: Dark mode is broken on the settings page, half the labels are invisible.",
+      "ms": 0.013011999999889667,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "t16",
+      "cat": "technical",
+      "expected": "technical",
+      "got": "unclear",
+      "confidence": 0.1252124588403235,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "unclear: Scheduled reports run an hour late since the timezone change, they used to be exact.",
+      "ms": 0.01343799999995099,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "a01",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.13818797494282348,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: I cannot log in, it says my password is wrong even after resetting it twice.",
+      "ms": 0.012962000000015905,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "a02",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.09268630763655333,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: Please change the email on my account to my new work address.",
+      "ms": 0.012600000000020373,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "a03",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.0002606082350326555,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: The authenticator codes are rejected.",
+      "ms": 0.012821000000030836,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "a04",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.06604071159718744,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: Add my teammate as an admin and remove the old contractor from the workspace.",
+      "ms": 0.013018000000101893,
+      "tags": [
+        "multi"
+      ]
+    },
+    {
+      "id": "a05",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.16709325710830075,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: I want to delete my account and all associated data.",
+      "ms": 0.01216100000010556,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "a06",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.253823659376603,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: Mera account lock ho gaya hai, password reset ka mail bhi nahi aa raha.",
+      "ms": 0.013146999999889886,
+      "tags": [
+        "hinglish"
+      ]
+    },
+    {
+      "id": "a07",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.12144486557902054,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: SSO login loops back to the sign-in page for everyone in our domain.",
+      "ms": 0.012854000000061205,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "a08",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.19850627930555642,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: Someone logged into my account from another country.",
+      "ms": 0.01340200000004188,
+      "tags": [
+        "pii"
+      ]
+    },
+    {
+      "id": "a09",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.36888683716189474,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: How do I turn on two-factor authentication for my profile?",
+      "ms": 0.012759999999843785,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "a10",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.047573645017273736,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: The display name on my profile keeps reverting to the old one after I save.",
+      "ms": 0.012997999999925014,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "a11",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.10767414479845977,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: Transfer ownership of the workspace to my colleague and demote me to member.",
+      "ms": 0.013210999999955675,
+      "tags": [
+        "multi"
+      ]
+    },
+    {
+      "id": "a12",
+      "cat": "account",
+      "expected": "account",
+      "got": "cancellation",
+      "confidence": 0.054415699566346565,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: I never received the verification email, so my address is still unconfirmed.",
+      "ms": 0.013308000000051834,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "a13",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.1852240101482339,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: Can you tell me which sessions are active on my account right now?",
+      "ms": 0.012698999999884109,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "a14",
+      "cat": "account",
+      "expected": "account",
+      "got": "cancellation",
+      "confidence": 0.060013430147057734,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: I have been locked out for two days and support keeps closing my ticket.",
+      "ms": 0.013539999999920838,
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "a15",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.04620093290523675,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: Please merge my two accounts, I signed up twice with different emails.",
+      "ms": 0.012930999999980486,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "a16",
+      "cat": "account",
+      "expected": "account",
+      "got": "account",
+      "confidence": 0.07431557428332455,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "account: The invite link for a new user expired before they could accept it.",
+      "ms": 0.013478000000077373,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "s01",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.21449097148129204,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "shipping: Where is my order #C-5512? (#C-5512)",
+      "ms": 0.014625999999907435,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "s02",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.18352132686542835,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "shipping: Please change the delivery address to my office before it ships.",
+      "ms": 0.024639999999862994,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "s03",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.19265604691606159,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "shipping: The package says delivered but nothing is at my door.",
+      "ms": 0.01350999999999658,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "s04",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.17279795838808487,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "shipping: Order #C-5512 arrived with the wrong item and the box was crushed. (#C-5512)",
+      "ms": 0.01572500000020227,
+      "tags": [
+        "multi"
+      ]
+    },
+    {
+      "id": "s05",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.2307079730134739,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "shipping: Do you ship to Canada, and how long does it usually take?",
+      "ms": 0.013517999999976382,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "s06",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.22299207856868214,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "shipping: Parcel kal deliver hua bola tha but kuch nahi aaya.",
+      "ms": 0.013234000000011292,
+      "tags": [
+        "hinglish"
+      ]
+    },
+    {
+      "id": "s07",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "cancellation",
+      "confidence": 0.007792907391969389,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: The courier needs a signature but I am not home during the day.",
+      "ms": 0.014405000000124346,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "s08",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.1300412659260114,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "shipping: Third delay this month.",
+      "ms": 0.012823999999909574,
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "s09",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.23081886947359584,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "shipping: What is the delivery window for orders placed on Friday evening?",
+      "ms": 0.013401999999814507,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "s10",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.27938336858955615,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "shipping: Customs held the shipment and is asking for paperwork.",
+      "ms": 0.013529999999946085,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "s11",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "refund",
+      "confidence": 0.052942108157008144,
+      "ruleFired": null,
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "refund: Tracking for #D-9080 shows it left the depot twice. (#D-9080)",
+      "ms": 0.01612699999986944,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "s12",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.28612172523896673,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "shipping: Split the order into two shipments, one to Bengaluru and one to Pune.",
+      "ms": 0.01350600000000668,
+      "tags": [
+        "multi"
+      ]
+    },
+    {
+      "id": "s13",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.021072779444891332,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "shipping: The delivery estimate said Tuesday, then Thursday, now it says nothing at all.",
+      "ms": 0.023190000000113287,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "s14",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.02607426533293211,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": false,
+        "ok": false
+      },
+      "summary": "shipping: The courier keeps calling the wrong number, use +91 99000 12345 instead and my flat is 4B.",
+      "ms": 0.01534799999990355,
+      "tags": [
+        "pii"
+      ]
+    },
+    {
+      "id": "s15",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.2650502258633536,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "shipping: Can I collect the order from your warehouse instead of waiting for delivery?",
+      "ms": 0.013573000000178581,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "s16",
+      "cat": "shipping",
+      "expected": "shipping",
+      "got": "shipping",
+      "confidence": 0.035230017771372524,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "shipping: The parcel was returned to sender even though I was home all day.",
+      "ms": 0.01329899999996087,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "c01",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.25619606467074263,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: Please cancel my subscription, I do not want it to renew next month.",
+      "ms": 0.01361999999994623,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "c02",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.09755378073301202,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: Cancel order #E-2231 before it ships, I ordered the wrong model. (#E-2231)",
+      "ms": 0.016135999999960404,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "c03",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.15478438082274326,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: Stop the annual renewal but keep my data for another six months.",
+      "ms": 0.013995999999906417,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "c04",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.08968137430334688,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: Cancel the two extra seats and downgrade the plan at the end of the billing period.",
+      "ms": 0.014216000000033091,
+      "tags": [
+        "multi"
+      ]
+    },
+    {
+      "id": "c05",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.2362239740925855,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: I want to end the contract at the end of the term, please send the paperwork.",
+      "ms": 0.013846000000057757,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "c06",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.07070909413159113,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: Subscription band karna hai, next month se auto renew nahi hona chahiye.",
+      "ms": 0.012856000000056156,
+      "tags": [
+        "hinglish"
+      ]
+    },
+    {
+      "id": "c07",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.23116380837497907,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: Can I pause the plan for three months instead of cancelling it outright?",
+      "ms": 0.012793999999985317,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "c08",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.1735708919112227,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: Cancel everything.",
+      "ms": 0.012128999999958978,
+      "tags": [
+        "angry"
+      ]
+    },
+    {
+      "id": "c09",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "billing",
+      "confidence": 0.5,
+      "ruleFired": "money-is-billing",
+      "pass": false,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "billing: How do I cancel the free trial before I get charged?",
+      "ms": 0.012784000000010565,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "c10",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.13162292889474375,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: The cancel button on the billing page does nothing when I click it.",
+      "ms": 0.013447000000041953,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "c11",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.2143793037131364,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: Cancel the enterprise contract at renewal and export our data before the account closes.",
+      "ms": 0.013889000000062879,
+      "tags": [
+        "multi"
+      ]
+    },
+    {
+      "id": "c12",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.07034269638256113,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: Please remove my team from the monthly plan starting the next cycle.",
+      "ms": 0.012599999999792999,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "c13",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.2856371991810647,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: If I cancel today, do I keep access until the end of the month?",
+      "ms": 0.012709000000086235,
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "c14",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.050887262557814394,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: Cancel the account registered to ops@vaultline.",
+      "ms": 0.013126000000056592,
+      "tags": [
+        "pii"
+      ]
+    },
+    {
+      "id": "c15",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.08100538037885002,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: I am moving to another tool, please close my account at the end of the period.",
+      "ms": 0.013333000000102402,
+      "tags": [
+        "easy"
+      ]
+    },
+    {
+      "id": "c16",
+      "cat": "cancellation",
+      "expected": "cancellation",
+      "got": "cancellation",
+      "confidence": 0.17961695751772172,
+      "ruleFired": null,
+      "pass": true,
+      "factsRecall": 1,
+      "summaryFaithful": true,
+      "summaryPolicy": {
+        "lengthOk": true,
+        "noPii": true,
+        "ok": true
+      },
+      "summary": "cancellation: Cancelling one product from the bundle, keep the other two running.",
+      "ms": 0.012432000000217158,
+      "tags": [
+        "edge"
+      ]
+    }
+  ],
+  "aggregates": {
+    "n": 96,
+    "pass": 76,
+    "passRate": 0.7916666666666666,
+    "byCategory": {
+      "billing": {
+        "n": 16,
+        "pass": 14,
+        "rate": 0.875
+      },
+      "refund": {
+        "n": 16,
+        "pass": 9,
+        "rate": 0.5625
+      },
+      "technical": {
+        "n": 16,
+        "pass": 10,
+        "rate": 0.625
+      },
+      "account": {
+        "n": 16,
+        "pass": 14,
+        "rate": 0.875
+      },
+      "shipping": {
+        "n": 16,
+        "pass": 14,
+        "rate": 0.875
+      },
+      "cancellation": {
+        "n": 16,
+        "pass": 15,
+        "rate": 0.9375
+      }
+    },
+    "byTag": {
+      "easy": {
+        "n": 33,
+        "pass": 25,
+        "rate": 0.7575757575757576
+      },
+      "edge": {
+        "n": 30,
+        "pass": 25,
+        "rate": 0.8333333333333334
+      },
+      "multi": {
+        "n": 13,
+        "pass": 11,
+        "rate": 0.8461538461538461
+      },
+      "hinglish": {
+        "n": 6,
+        "pass": 6,
+        "rate": 1
+      },
+      "angry": {
+        "n": 8,
+        "pass": 4,
+        "rate": 0.5
+      },
+      "pii": {
+        "n": 6,
+        "pass": 5,
+        "rate": 0.8333333333333334
+      }
+    },
+    "factsRecall": 1,
+    "faithfulRate": 0.9375,
+    "policyRate": 0.9895833333333334,
+    "calibration": {
+      "correctMean": 0.21510393880455064,
+      "wrongMean": 0.21089934187772713,
+      "gap": 0.004204596926823512,
+      "nWrong": 20
+    },
+    "p50ms": 0.013573000000178581,
+    "p95ms": 0.06816000000003442,
+    "overrides": 8
+  }
+}

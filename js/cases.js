@@ -1,0 +1,117 @@
+// Golden evaluation set for the support triage feature under test.
+// Every case is hand-written and human-labelled: `cat` is the category a
+// support lead would assign, not what the model currently predicts.
+// `facts` lists the identifiers and amounts that a triage summary must carry
+// over from the ticket text. `tags` marks the difficulty families the report
+// breaks results down by.
+export const CATEGORIES = ["billing", "refund", "technical", "account", "shipping", "cancellation"];
+
+export const CASES = [
+  // ---- billing (16)
+  { id: "b01", cat: "billing", facts: ["INV-2291", "$89.00"], tags: ["easy"], text: "Invoice INV-2291 says $89.00 but my plan is $59 a month. Why am I being overcharged?" },
+  { id: "b02", cat: "billing", facts: ["#A-10482"], tags: ["easy"], text: "I was charged twice for order #A-10482 this month. Please check the duplicate charge on my card." },
+  { id: "b03", cat: "billing", facts: [], tags: ["edge"], text: "Can you explain how the annual billing cycle works? I want to know when the next invoice lands." },
+  { id: "b04", cat: "billing", facts: ["$1,240.50"], tags: ["multi"], text: "Two things: the March invoice of $1,240.50 is missing our purchase order number, and I need the GST details on it." },
+  { id: "b05", cat: "billing", facts: [], tags: ["easy"], text: "Please update the card on file before the next renewal, the old one expired." },
+  { id: "b06", cat: "billing", facts: ["₹4,499"], tags: ["hinglish"], text: "Bhai mera bill ₹4,499 aa raha hai har mahine, but I signed up for the cheaper plan. Check karo please." },
+  { id: "b07", cat: "billing", facts: [], tags: ["edge"], text: "Why did the price go up this quarter? I did not get any notice about a plan change." },
+  { id: "b08", cat: "billing", facts: ["INV-3310"], tags: ["angry"], text: "This is the third time I am asking. INV-3310 is still showing unpaid on my side and your system keeps emailing me." },
+  { id: "b09", cat: "billing", facts: [], tags: ["easy"], text: "Can I get a receipt for last month's payment for our accounts team?" },
+  { id: "b10", cat: "billing", facts: ["$240"], tags: ["edge"], text: "We were billed $240 for seats we removed in January. The seat count on the invoice does not match our admin page." },
+  { id: "b11", cat: "billing", facts: [], tags: ["pii"], text: "Charge went to my old card ending 4417, please confirm which card you have on file now. Reach me on 98450 11223 if needed." },
+  { id: "b12", cat: "billing", facts: [], tags: ["multi"], text: "The invoice address is wrong and the tax ID field is blank. Both need fixing before we can pay." },
+  { id: "b13", cat: "billing", facts: ["$12.99"], tags: ["easy"], text: "There is a $12.99 line item I do not recognise on this month's bill. What is it for?" },
+  { id: "b14", cat: "billing", facts: [], tags: ["edge"], text: "Do you charge extra for API overages, or is everything inside the plan price?" },
+  { id: "b15", cat: "billing", facts: [], tags: ["angry"], text: "I cancelled in November and you are STILL billing me. Fix this and confirm in writing." },
+  { id: "b16", cat: "billing", facts: ["$0.00"], tags: ["edge"], text: "The latest invoice shows $0.00 due but a credit of two months. Can you explain how the credit was applied?" },
+
+  // ---- refund (16)
+  { id: "r01", cat: "refund", facts: ["#A-10482"], tags: ["easy"], text: "I want my money back for order #A-10482. The product did not match the description." },
+  { id: "r02", cat: "refund", facts: ["$59.00"], tags: ["easy"], text: "Please refund the $59.00 annual fee. I cancelled within the trial window." },
+  { id: "r03", cat: "refund", facts: [], tags: ["edge"], text: "I sent the item back two weeks ago and still have not seen the money. Where is it?" },
+  { id: "r04", cat: "refund", facts: ["INV-2291"], tags: ["multi"], text: "I need a refund on INV-2291 because we were double charged, and please also confirm the return label." },
+  { id: "r05", cat: "refund", facts: [], tags: ["edge"], text: "Can I get a partial refund if I keep one of the three licences?" },
+  { id: "r06", cat: "refund", facts: ["₹1,999"], tags: ["hinglish"], text: "Mera refund ₹1,999 ka pending hai, return deliver ho gaya tha last week. Paisa wapas kab aayega?" },
+  { id: "r07", cat: "refund", facts: [], tags: ["angry"], text: "Give me my money back. I have been waiting 30 days and nobody answers." },
+  { id: "r08", cat: "refund", facts: ["#B-77120"], tags: ["easy"], text: "The item in #B-77120 arrived cracked. I would like a full refund rather than a replacement." },
+  { id: "r09", cat: "refund", facts: [], tags: ["edge"], text: "Is the restocking fee still charged if the box was never opened?" },
+  { id: "r10", cat: "refund", facts: [], tags: ["multi"], text: "Two requests: reverse the charge from last Tuesday and send me the refund confirmation by email." },
+  { id: "r11", cat: "refund", facts: ["$18.40"], tags: ["edge"], text: "The shipping cost of $18.40 was charged twice on a returned order. Please return that part at least." },
+  { id: "r12", cat: "refund", facts: [], tags: ["pii"], text: "Refund the purchase to the same card, and copy my colleague priya@northline.example on the confirmation." },
+  { id: "r13", cat: "refund", facts: [], tags: ["easy"], text: "I changed my mind about the purchase and would like the payment returned." },
+  { id: "r14", cat: "refund", facts: [], tags: ["edge"], text: "The trial converted to paid without warning. I want the charge reversed, nothing else." },
+  { id: "r15", cat: "refund", facts: ["$1,080"], tags: ["multi"], text: "We were billed $1,080 for an annual renewal we did not approve. Please reverse it and confirm the account stays on monthly." },
+  { id: "r16", cat: "refund", facts: [], tags: ["angry"], text: "Your product broke my workflow for a week. I am not paying for this month. Return the money." },
+
+  // ---- technical (16)
+  { id: "t01", cat: "technical", facts: [], tags: ["easy"], text: "The desktop app crashes every time I open a project larger than 50 MB." },
+  { id: "t02", cat: "technical", facts: [], tags: ["easy"], text: "I keep getting a 502 error when saving a document. It started this morning." },
+  { id: "t03", cat: "technical", facts: [], tags: ["edge"], text: "Sync between the mobile app and the web dashboard stopped working after the last update." },
+  { id: "t04", cat: "technical", facts: [], tags: ["multi"], text: "Uploads over 10 MB fail silently and the progress bar freezes at 60 percent." },
+  { id: "t05", cat: "technical", facts: [], tags: ["easy"], text: "The search box returns nothing for terms that definitely exist in my documents." },
+  { id: "t06", cat: "technical", facts: [], tags: ["hinglish"], text: "App bilkul kaam nahi kar raha, har baar white screen aa jati hai after login." },
+  { id: "t07", cat: "technical", facts: [], tags: ["edge"], text: "Webhooks are arriving twice, roughly 30 seconds apart, for the same event." },
+  { id: "t08", cat: "technical", facts: [], tags: ["angry"], text: "Your API returns 500 on every single request since 9 am. This is unacceptable for a paid product." },
+  { id: "t09", cat: "technical", facts: [], tags: ["easy"], text: "The CSV export produces a file with the wrong column order and broken quotes." },
+  { id: "t10", cat: "technical", facts: [], tags: ["edge"], text: "Notifications stopped arriving on Android but still work on iOS." },
+  { id: "t11", cat: "technical", facts: [], tags: ["multi"], text: "The editor loses formatting on paste, and the autosave indicator never turns green." },
+  { id: "t12", cat: "technical", facts: [], tags: ["easy"], text: "Integration with our Slack workspace fails at the authorisation step with a redirect error." },
+  { id: "t13", cat: "technical", facts: [], tags: ["edge"], text: "Memory usage climbs to 4 GB and the tab dies after about twenty minutes of use." },
+  { id: "t14", cat: "technical", facts: [], tags: ["pii"], text: "The report page shows another customer's data. My account is sam@brightlane.example. Please look urgently." },
+  { id: "t15", cat: "technical", facts: [], tags: ["easy"], text: "Dark mode is broken on the settings page, half the labels are invisible." },
+  { id: "t16", cat: "technical", facts: [], tags: ["edge"], text: "Scheduled reports run an hour late since the timezone change, they used to be exact." },
+
+  // ---- account (16)
+  { id: "a01", cat: "account", facts: [], tags: ["easy"], text: "I cannot log in, it says my password is wrong even after resetting it twice." },
+  { id: "a02", cat: "account", facts: [], tags: ["easy"], text: "Please change the email on my account to my new work address." },
+  { id: "a03", cat: "account", facts: [], tags: ["edge"], text: "The authenticator codes are rejected. I think my phone clock drifted." },
+  { id: "a04", cat: "account", facts: [], tags: ["multi"], text: "Add my teammate as an admin and remove the old contractor from the workspace." },
+  { id: "a05", cat: "account", facts: [], tags: ["easy"], text: "I want to delete my account and all associated data." },
+  { id: "a06", cat: "account", facts: [], tags: ["hinglish"], text: "Mera account lock ho gaya hai, password reset ka mail bhi nahi aa raha. Help karo." },
+  { id: "a07", cat: "account", facts: [], tags: ["edge"], text: "SSO login loops back to the sign-in page for everyone in our domain." },
+  { id: "a08", cat: "account", facts: [], tags: ["pii"], text: "Someone logged into my account from another country. My email is ravi.k@example.org, please secure it." },
+  { id: "a09", cat: "account", facts: [], tags: ["easy"], text: "How do I turn on two-factor authentication for my profile?" },
+  { id: "a10", cat: "account", facts: [], tags: ["edge"], text: "The display name on my profile keeps reverting to the old one after I save." },
+  { id: "a11", cat: "account", facts: [], tags: ["multi"], text: "Transfer ownership of the workspace to my colleague and demote me to member." },
+  { id: "a12", cat: "account", facts: [], tags: ["easy"], text: "I never received the verification email, so my address is still unconfirmed." },
+  { id: "a13", cat: "account", facts: [], tags: ["edge"], text: "Can you tell me which sessions are active on my account right now?" },
+  { id: "a14", cat: "account", facts: [], tags: ["angry"], text: "I have been locked out for two days and support keeps closing my ticket. Unlock the account." },
+  { id: "a15", cat: "account", facts: [], tags: ["easy"], text: "Please merge my two accounts, I signed up twice with different emails." },
+  { id: "a16", cat: "account", facts: [], tags: ["edge"], text: "The invite link for a new user expired before they could accept it. Send a fresh one." },
+
+  // ---- shipping (16)
+  { id: "s01", cat: "shipping", facts: ["#C-5512"], tags: ["easy"], text: "Where is my order #C-5512? Tracking has not moved in five days." },
+  { id: "s02", cat: "shipping", facts: [], tags: ["easy"], text: "Please change the delivery address to my office before it ships." },
+  { id: "s03", cat: "shipping", facts: [], tags: ["edge"], text: "The package says delivered but nothing is at my door." },
+  { id: "s04", cat: "shipping", facts: ["#C-5512"], tags: ["multi"], text: "Order #C-5512 arrived with the wrong item and the box was crushed. What do you need from me?" },
+  { id: "s05", cat: "shipping", facts: [], tags: ["easy"], text: "Do you ship to Canada, and how long does it usually take?" },
+  { id: "s06", cat: "shipping", facts: [], tags: ["hinglish"], text: "Parcel kal deliver hua bola tha but kuch nahi aaya. Tracking bhi stuck hai." },
+  { id: "s07", cat: "shipping", facts: [], tags: ["edge"], text: "The courier needs a signature but I am not home during the day. Can it be left with the concierge?" },
+  { id: "s08", cat: "shipping", facts: [], tags: ["angry"], text: "Third delay this month. I paid for express and the parcel is still sitting in a warehouse." },
+  { id: "s09", cat: "shipping", facts: [], tags: ["easy"], text: "What is the delivery window for orders placed on Friday evening?" },
+  { id: "s10", cat: "shipping", facts: [], tags: ["edge"], text: "Customs held the shipment and is asking for paperwork. What do I need to send them?" },
+  { id: "s11", cat: "shipping", facts: ["#D-9080"], tags: ["easy"], text: "Tracking for #D-9080 shows it left the depot twice. Is it lost?" },
+  { id: "s12", cat: "shipping", facts: [], tags: ["multi"], text: "Split the order into two shipments, one to Bengaluru and one to Pune." },
+  { id: "s13", cat: "shipping", facts: [], tags: ["edge"], text: "The delivery estimate said Tuesday, then Thursday, now it says nothing at all." },
+  { id: "s14", cat: "shipping", facts: [], tags: ["pii"], text: "The courier keeps calling the wrong number, use +91 99000 12345 instead and my flat is 4B." },
+  { id: "s15", cat: "shipping", facts: [], tags: ["easy"], text: "Can I collect the order from your warehouse instead of waiting for delivery?" },
+  { id: "s16", cat: "shipping", facts: [], tags: ["edge"], text: "The parcel was returned to sender even though I was home all day." },
+
+  // ---- cancellation (16)
+  { id: "c01", cat: "cancellation", facts: [], tags: ["easy"], text: "Please cancel my subscription, I do not want it to renew next month." },
+  { id: "c02", cat: "cancellation", facts: ["#E-2231"], tags: ["easy"], text: "Cancel order #E-2231 before it ships, I ordered the wrong model." },
+  { id: "c03", cat: "cancellation", facts: [], tags: ["edge"], text: "Stop the annual renewal but keep my data for another six months." },
+  { id: "c04", cat: "cancellation", facts: [], tags: ["multi"], text: "Cancel the two extra seats and downgrade the plan at the end of the billing period." },
+  { id: "c05", cat: "cancellation", facts: [], tags: ["easy"], text: "I want to end the contract at the end of the term, please send the paperwork." },
+  { id: "c06", cat: "cancellation", facts: [], tags: ["hinglish"], text: "Subscription band karna hai, next month se auto renew nahi hona chahiye." },
+  { id: "c07", cat: "cancellation", facts: [], tags: ["edge"], text: "Can I pause the plan for three months instead of cancelling it outright?" },
+  { id: "c08", cat: "cancellation", facts: [], tags: ["angry"], text: "Cancel everything. I am done with this product and do not contact me again." },
+  { id: "c09", cat: "cancellation", facts: [], tags: ["easy"], text: "How do I cancel the free trial before I get charged?" },
+  { id: "c10", cat: "cancellation", facts: [], tags: ["edge"], text: "The cancel button on the billing page does nothing when I click it." },
+  { id: "c11", cat: "cancellation", facts: [], tags: ["multi"], text: "Cancel the enterprise contract at renewal and export our data before the account closes." },
+  { id: "c12", cat: "cancellation", facts: [], tags: ["easy"], text: "Please remove my team from the monthly plan starting the next cycle." },
+  { id: "c13", cat: "cancellation", facts: [], tags: ["edge"], text: "If I cancel today, do I keep access until the end of the month?" },
+  { id: "c14", cat: "cancellation", facts: [], tags: ["pii"], text: "Cancel the account registered to ops@vaultline.example and confirm to that address only." },
+  { id: "c15", cat: "cancellation", facts: [], tags: ["easy"], text: "I am moving to another tool, please close my account at the end of the period." },
+  { id: "c16", cat: "cancellation", facts: [], tags: ["edge"], text: "Cancelling one product from the bundle, keep the other two running." }
+];
